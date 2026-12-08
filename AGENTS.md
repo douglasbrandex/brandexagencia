@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- The public site is the standalone file public/site.html, served at "/" by a GET handler in src/routes/index.tsx; edit that file for site changes (kept as one HTML file to match the user's original).
